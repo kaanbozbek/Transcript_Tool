@@ -1,4 +1,4 @@
-# ARK Transkript Aracı
+# Transkript Aracı
 
 Whisper-powered batch audio/video transcription tool with a dark-themed GUI.
 
